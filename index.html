@@ -7,12 +7,22 @@
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
-    font-family:monospace;
+    font-family: "Trebuchet MS", "Tahoma", sans-serif;
+    -webkit-font-smoothing: none;
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
 }
+    .monster{
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        width: 400px;
+        height: 4000px;
+        background: url("kind-monstr.png") bottom center / contain no-repeat;
+        z-index: -1;
+    }
     .window{
         width: 90%;
         max-width: 1100px;
@@ -35,31 +45,65 @@
         box-sizing: border-box;
         min-height: 60vh;
         background-color: rgb(220, 220, 220);
-        color: black;
+        color: #3b3b3b;
+        text-shadow: 1px 1px 0;
         padding: 20px;
         margin: 4px;
     }
      h1{
-        font-size: 2rem;
+        font-family: "Tahoma", "Geneva", sans-serif;
+        font-size: 3rem;
+        text-transform: uppercase;
+        letter-spacing: 3px;
      }
      p{
-        font-size: 1.25rem;
+        font-family: "Trebuchet MS", "Tahoma", sans-serif;
+        font-size: 1.5rem;
+     }
+     .secret{
+        color: transparent;
+        top: 0;
+        font-size: 1rem;
+        position:fixed ;
+     }
+     input{
+        background-color: #ffffff;
+        border: 2px inset #808080;
+        padding: 4px 6px;
+     }
+     button{
+        background-color: #c0c0c0;
+        border: 2px outset #ffffff;
+        cursor: pointer;
      }
     </style>
 </head>
 <body>
     <!-- Послушай если ты это видишь, меня уже нет в живых
      он уже  рядом, пока я искал артефакты я случайно нажал не туда и 
-     он услышал. я смог найти только один,тебе наверное поможет artefact{H1 i5 m4 g0d}-->
-    
+     он услышал. я смог найти только один,тебе наверное поможет artefact{H1_i5_m4_g0d}-->
+    <div class="monster"></div>
+    <span class="secret">Привет, я не понимаю что просиходит, я хотел просто сделать сайт откуда
+    откуда тут это чучело, он удаляет то что я не прячу, но мне удалось сделать систему которая прямо
+    в лицо ему тычет на то что он не долядел, он злиться но вроде бы слабеет. Вот тебе artefact{l0v3_m4_k1n9}
+    </span>
     <div class="window">
         <div class="window-header"><span>C:\BEQUIET\README.txt </span>
              <span>[_] [□] [X]</span> </div>
         <div class="window-body">
             <h1>Он все слышит.. будь тише tsss....</h1>
-            <p>Ты не сможешь его победить. ОН ВСЕ СЛЫШИТ. попробуй поискать артефекты, может тогда ты спасешься</p>
-            
+            <p>Ты теперь тоже впутан это, у тебя нету выбора, главное будь тише, он расставил тут по всюду ловушки, ты можешь
+                ослабить его если найдешь артефакты, я надеюсь ты играл в ctf иначе тебя ждет моя судьба. Удачи.
+            </p>
+            <input type="text" id="flag-input" placeholder="artefact{}">
+            <button id="ckeck-btn">Осеменить</button>
+            <p id="result-massage"></p>
         </div>
     </div>
+    <script>
+        const input = document.getElementById(flag-input);
+        const button = document.getElementById(check-btn);
+        const result = document.getElementById(result-message);
+    </script>
 </body>
 </html>
