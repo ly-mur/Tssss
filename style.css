@@ -1,0 +1,80 @@
+body{
+    background-image:url("fon.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: "Trebuchet MS", "Tahoma", sans-serif;
+    -webkit-font-smoothing: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+/* КЛАССЫ */
+    .monster{
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        width: 400px;
+        height: 90vh;
+        background: url("kind-monstr.png") bottom center / contain no-repeat;
+        z-index: -1;
+    }
+    .secret{
+        color: transparent;
+        top: 0;
+        font-size: 1rem;
+        position:fixed ;   
+    } 
+    /*WINDOW*/
+    .window{
+        width: 90%;
+        max-width: 1100px;
+        min-height: 60vh;
+        background-color: #c0c0c0;
+        border: 2px solid rgba(255, 255, 255, 0.1);
+        border-right-color: #404040;
+        border-bottom-color: #404040;
+        box-shadow: 5px 5px 7px rgba(0, 0, 0, 0.7);
+    }
+    .window-header {
+        background-color: #000080;
+        color: white;
+        box-sizing: border-box;
+        padding: 6px 10px;
+        display: flex;
+        justify-content: space-between;
+    }
+    .window-body{
+        box-sizing: border-box;
+        min-height: 60vh;
+        background-color: rgb(220, 220, 220);
+        color: #3b3b3b;
+        text-shadow: 1px 1px 0;
+        padding: 20px;
+        margin: 4px;
+    }
+
+    /* ЭЛЕМЕНТЫ */
+     h1{
+        font-family: "Tahoma", "Geneva", sans-serif;
+        font-size: 3rem;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+     }
+     p{
+        font-family: "Trebuchet MS", "Tahoma", sans-serif;
+        font-size: 1.5rem;
+     }
+ 
+     /* ЭЛЕМЕНТЫ ФОРМ */
+     input{
+        background-color: #ffffff;
+        border: 2px inset #808080;
+        padding: 4px 6px;
+     }
+     button{
+        background-color: #c0c0c0;
+        border: 2px outset #ffffff;
+        cursor: pointer;
+     }
