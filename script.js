@@ -1,6 +1,7 @@
 const flags = [
     'artefact{H1_i5_m4_g0d}',
-    'artefact{l0v3_m4_k1n9}'
+    'artefact{l0v3_m4_k1n9}',
+    'artefact{D1e_f07_k1n9}'
 ]
 function checkFlag() {
         const userFlag = input.value.trim()
