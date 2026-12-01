@@ -2,7 +2,7 @@ body{
     background-image:url("fon.png");
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
+    background-attachment: scroll;
     font-family: "Trebuchet MS", "Tahoma", sans-serif;
     -webkit-font-smoothing: none;
     display: flex;
@@ -15,7 +15,7 @@ body{
         position: fixed;
         right: 0;
         bottom: 0;
-        width: 400px;
+        width: min(400px, 60vw);
         height: 90vh;
         background: url("kind-monstr.png") bottom center / contain no-repeat;
         z-index: -1;
@@ -26,6 +26,23 @@ body{
         font-size: 1rem;
         position:fixed ;   
     } 
+    /* КНОПКИ */
+    #close-btn {
+        background-color: #c0c0c0;
+        border: 2px outset #ffffff;
+        cursor: pointer;
+    }
+    #alarm{
+        position: fixed;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        height: auto;
+        max-width: 100%;
+        max-height: 90vh;
+        object-fit: contain;
+        z-index: 9999;
+    }
     /*WINDOW*/
     .window{
         width: 90%;
@@ -58,13 +75,13 @@ body{
     /* ЭЛЕМЕНТЫ */
      h1{
         font-family: "Tahoma", "Geneva", sans-serif;
-        font-size: 3rem;
+        font-size: clamp(1.4rem, 6vw, 3rem);
         text-transform: uppercase;
         letter-spacing: 3px;
      }
      p{
         font-family: "Trebuchet MS", "Tahoma", sans-serif;
-        font-size: 1.5rem;
+        font-size: clamp(1.3rem, 4vw, 1.5rem);
      }
  
      /* ЭЛЕМЕНТЫ ФОРМ */
