@@ -1,5 +1,5 @@
 body{
-    background-image:url("fon.png");
+    background-image:url("images/fon.png");
     background-size: cover;
     background-position: center;
     background-attachment: scroll;
@@ -17,7 +17,7 @@ body{
         bottom: 0;
         width: min(400px, 60vw);
         height: 90vh;
-        background: url("kind-monstr.png") bottom center / contain no-repeat;
+        background: url("images/kind-monstr.png") bottom center / contain no-repeat;
         z-index: -1;
     }
     .secret{

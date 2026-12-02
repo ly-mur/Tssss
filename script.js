@@ -1,11 +1,14 @@
 const flags = [
-    'artefact{H1_i5_m4_g0d}',
-    'artefact{l0v3_m4_k1n9}',
-    'artefact{D1e_f07_k1n9}'
+    '551fc65a0cde5acfc271674c5a7e97ba64c0b980274d9880030c717e6a55c386',
+    '91ccf2810cffa9f05f2e55743d70b6d0ab3ff334be47c6da4bbceef69beee5b9',
+    'a830ecc7468d67d849de2311f171aba9ee556e48cbec16a45be0392d56a912a9'
 ]
-function checkFlag() {
-        const userFlag = input.value.trim()
-        if (flags.includes(userFlag)){
+async function checkFlag() {
+        const userFlag = new TextEncoder().encode(input.value.trim())
+        const buffer = await crypto.subtle.digest('SHA-256', userFlag);
+        const hashArray = Array.from(new Uint8Array(buffer))
+        .map(b => b.toString(16).padStart(2, '0')).join('');  
+        if (flags.includes(hashArray)){
             result.textContent = 'Артефакт найден...Кажется он слабеет...'
             result.style.color = "green"
         } else{
