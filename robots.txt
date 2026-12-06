@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /pls_save_secret.html
